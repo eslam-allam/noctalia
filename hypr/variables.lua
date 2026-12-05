@@ -6,7 +6,7 @@ local M = {}
 M.terminal = "ghostty"
 M.browser = "zen-browser"
 M.editor = "ghostty -e nvim"
-M.fileExplorer = "nautilus"
+M.fileExplorer = "luciole"
 
 -- Touchpad
 M.touchpadDisableTyping = true
