@@ -1,6 +1,7 @@
 local v = require("variables")
 local wsaction = require("scripts.wsaction")
 local toggleWorkspace = require("scripts.toggleWorkspace")
+local helper = require("hyprland.helpers")
 
 
 hl.define_submap("global", function()
@@ -182,7 +183,7 @@ hl.define_submap("global", function()
   hl.bind("SUPER + W", hl.dsp.exec_cmd("wayscriber --active"))
   hl.bind("SUPER + N", hl.dsp.exec_cmd("noctalia msg bar-toggle"))
 
-  if hl.plugin.scrolloverview ~= nil then
+  if helper.is_plugin_loaded("scrolloverview") then
     hl.bind("SUPER + Tab", hl.plugin.scrolloverview.overview("toggle all"))
   else
     hl.notification.create({text = "Scroll Overview plugin not available!!", timeout = 5000, color = "#FFFF00"})
